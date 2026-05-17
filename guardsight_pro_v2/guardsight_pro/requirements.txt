@@ -1,0 +1,8 @@
+# GuardSight AI v2.0 — Python Dependencies
+# Install with: pip install -r requirements.txt
+
+ultralytics>=8.0.0
+opencv-python>=4.8.0
+pygame>=2.5.0
+flask>=3.0.0
+python-dotenv>=1.0.0

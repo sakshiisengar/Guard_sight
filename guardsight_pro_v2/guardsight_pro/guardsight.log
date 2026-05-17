@@ -1,0 +1,7 @@
+2026-05-16 09:15:55  [INFO    ]  ============================================================
+2026-05-16 09:15:55  [INFO    ]    GuardSight AI v2.0 — Starting
+2026-05-16 09:15:55  [INFO    ]  ============================================================
+2026-05-16 09:15:55  [INFO    ]  Database ready: guardsight.db
+2026-05-16 09:15:55  [WARNING ]  Email not configured. Set GUARDSIGHT_EMAIL, GUARDSIGHT_PASSWORD, GUARDSIGHT_RECIPIENT in .env
+2026-05-16 09:15:55  [INFO    ]  Alarm loaded: alarm.mp3
+2026-05-16 09:15:55  [ERROR   ]  Cannot open camera 0
